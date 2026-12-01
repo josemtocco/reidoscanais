@@ -1,8 +1,8 @@
 {
- "quando": 1796023319,
- "duracao_seg": 639,
+ "quando": 1796088855,
+ "duracao_seg": 677,
  "resumo": {
-  "quebrado": 109,
+  "quebrado": 115,
   "tocando": 3
  },
  "canais": [
@@ -277,6 +277,24 @@
    "url": ""
   },
   {
+   "id": "dreamworks",
+   "nome": "DreamWorks",
+   "categoria": "Infantil",
+   "status": "quebrado",
+   "motivo": "sem quadro de video",
+   "falhas": 1,
+   "url": ""
+  },
+  {
+   "id": "dumdum",
+   "nome": "DumDum",
+   "categoria": "Infantil",
+   "status": "quebrado",
+   "motivo": "sem quadro de video",
+   "falhas": 1,
+   "url": ""
+  },
+  {
    "id": "e",
    "nome": "E!",
    "categoria": "Entretenimento",
@@ -354,6 +372,15 @@
    "categoria": "Documentários",
    "status": "quebrado",
    "motivo": "canal so em DASH protegido (o SS IPTV nao abre)",
+   "falhas": 1,
+   "url": ""
+  },
+  {
+   "id": "getv",
+   "nome": "GE TV",
+   "categoria": "Esportes",
+   "status": "quebrado",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -439,11 +466,20 @@
    "url": ""
   },
   {
+   "id": "hbomundi",
+   "nome": "HBO Mundi",
+   "categoria": "Outros",
+   "status": "quebrado",
+   "motivo": "o player nao entregou link de video",
+   "falhas": 1,
+   "url": ""
+  },
+  {
    "id": "hbopop",
    "nome": "HBO Pop",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -961,11 +997,29 @@
    "url": ""
   },
   {
+   "id": "tvgazeta",
+   "nome": "TV Gazeta",
+   "categoria": "Canais Abertos",
+   "status": "quebrado",
+   "motivo": "sem quadro de video",
+   "falhas": 1,
+   "url": ""
+  },
+  {
    "id": "tvnovotempo",
    "nome": "TV Novo Tempo",
    "categoria": "Canais Abertos",
    "status": "quebrado",
    "motivo": "o player nao entregou link de video",
+   "falhas": 1,
+   "url": ""
+  },
+  {
+   "id": "tvratimbum",
+   "nome": "TV Ra Tim Bum",
+   "categoria": "Infantil",
+   "status": "quebrado",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -1001,7 +1055,7 @@
    "nome": "WooHoo",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
