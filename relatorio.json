@@ -1,6 +1,6 @@
 {
- "quando": 1796176066,
- "duracao_seg": 627,
+ "quando": 1796280274,
+ "duracao_seg": 621,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -641,7 +641,7 @@
    "nome": "Premiere 2",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -650,7 +650,7 @@
    "nome": "Premiere 3",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -659,7 +659,7 @@
    "nome": "Premiere 4",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -668,7 +668,7 @@
    "nome": "Premiere 5",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -677,7 +677,7 @@
    "nome": "Premiere 6",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -686,7 +686,7 @@
    "nome": "Premiere 7",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -695,7 +695,7 @@
    "nome": "Premiere 8",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -1019,7 +1019,7 @@
    "nome": "TV Ra Tim Bum",
    "categoria": "Infantil",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
