@@ -1,6 +1,6 @@
 {
- "quando": 1796280274,
- "duracao_seg": 621,
+ "quando": 1796370040,
+ "duracao_seg": 616,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -173,7 +173,7 @@
    "nome": "Cinemax",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
