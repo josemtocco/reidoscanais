@@ -1,6 +1,6 @@
 {
- "quando": 1796416422,
- "duracao_seg": 673,
+ "quando": 1796453854,
+ "duracao_seg": 623,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -974,7 +974,7 @@
    "nome": "TV Aparecida",
    "categoria": "Canais Abertos",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
