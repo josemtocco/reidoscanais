@@ -1,6 +1,6 @@
 {
- "quando": 1796453854,
- "duracao_seg": 623,
+ "quando": 1796501388,
+ "duracao_seg": 596,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -596,7 +596,7 @@
    "nome": "Paramount+",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -605,7 +605,7 @@
    "nome": "Paramount+ 2",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -614,7 +614,7 @@
    "nome": "Paramount+ 3",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -623,7 +623,7 @@
    "nome": "Paramount+ 4",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -974,7 +974,7 @@
    "nome": "TV Aparecida",
    "categoria": "Canais Abertos",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -1055,7 +1055,7 @@
    "nome": "WooHoo",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
