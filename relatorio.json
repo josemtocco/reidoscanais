@@ -1,6 +1,6 @@
 {
- "quando": 1796539685,
- "duracao_seg": 634,
+ "quando": 1796587810,
+ "duracao_seg": 616,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -173,7 +173,7 @@
    "nome": "Cinemax",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -641,7 +641,7 @@
    "nome": "Premiere 2",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -650,7 +650,7 @@
    "nome": "Premiere 3",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -659,7 +659,7 @@
    "nome": "Premiere 4",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -668,7 +668,7 @@
    "nome": "Premiere 5",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -677,7 +677,7 @@
    "nome": "Premiere 6",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -686,7 +686,7 @@
    "nome": "Premiere 7",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -695,7 +695,7 @@
    "nome": "Premiere 8",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -794,7 +794,7 @@
    "nome": "Space",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "canal so em DASH protegido (o SS IPTV nao abre)",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -938,7 +938,7 @@
    "nome": "TNT",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "canal so em DASH protegido (o SS IPTV nao abre)",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
