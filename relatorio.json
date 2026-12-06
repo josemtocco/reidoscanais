@@ -1,6 +1,6 @@
 {
- "quando": 1796501388,
- "duracao_seg": 596,
+ "quando": 1796539685,
+ "duracao_seg": 634,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -1055,7 +1055,7 @@
    "nome": "WooHoo",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
