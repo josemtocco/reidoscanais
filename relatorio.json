@@ -1,6 +1,6 @@
 {
- "quando": 1796627911,
- "duracao_seg": 591,
+ "quando": 1796694002,
+ "duracao_seg": 628,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -468,7 +468,7 @@
   {
    "id": "hbomundi",
    "nome": "HBO Mundi",
-   "categoria": "Outros",
+   "categoria": "Filmes e Séries",
    "status": "quebrado",
    "motivo": "o player nao entregou link de video",
    "falhas": 1,
