@@ -1,6 +1,6 @@
 {
- "quando": 1797053685,
- "duracao_seg": 556,
+ "quando": 1797112345,
+ "duracao_seg": 649,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -47,7 +47,7 @@
    "nome": "Animal Planet",
    "categoria": "Documentários",
    "status": "quebrado",
-   "motivo": "servidor respondeu 403",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -605,7 +605,7 @@
    "nome": "Paramount+ 2",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -614,7 +614,7 @@
    "nome": "Paramount+ 3",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -623,7 +623,7 @@
    "nome": "Paramount+ 4",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -632,7 +632,7 @@
    "nome": "Premiere",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -668,7 +668,7 @@
    "nome": "Premiere 5",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 403",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -677,7 +677,7 @@
    "nome": "Premiere 6",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -686,7 +686,7 @@
    "nome": "Premiere 7",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -695,7 +695,7 @@
    "nome": "Premiere 8",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -794,7 +794,7 @@
    "nome": "Space",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -803,7 +803,7 @@
    "nome": "Sportv",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -812,7 +812,7 @@
    "nome": "Sportv 2",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -821,7 +821,7 @@
    "nome": "Sportv 3",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -830,7 +830,7 @@
    "nome": "SportyNet",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -839,7 +839,7 @@
    "nome": "SportyNet+ 1",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -848,7 +848,7 @@
    "nome": "SportyNet+ 2",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -857,7 +857,7 @@
    "nome": "SportyNet+ 3",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -938,7 +938,7 @@
    "nome": "TNT",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -1046,7 +1046,7 @@
    "nome": "Warner TV",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "servidor respondeu 403",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -1055,7 +1055,7 @@
    "nome": "WooHoo",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "servidor respondeu 403",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -1064,7 +1064,7 @@
    "nome": "XSports",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   }
