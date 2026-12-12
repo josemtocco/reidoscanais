@@ -1,6 +1,6 @@
 {
- "quando": 1796979756,
- "duracao_seg": 604,
+ "quando": 1797053685,
+ "duracao_seg": 556,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -47,7 +47,7 @@
    "nome": "Animal Planet",
    "categoria": "Documentários",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -56,7 +56,7 @@
    "nome": "Arte1",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -65,7 +65,7 @@
    "nome": "AXN",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -74,7 +74,7 @@
    "nome": "Band",
    "categoria": "Canais Abertos",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -92,7 +92,7 @@
    "nome": "Band Sports",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -128,7 +128,7 @@
    "nome": "Cartoon Network",
    "categoria": "Infantil",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -137,7 +137,7 @@
    "nome": "Cartoonito",
    "categoria": "Infantil",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -173,7 +173,7 @@
    "nome": "Cinemax",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -200,7 +200,7 @@
    "nome": "Curta!",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -209,7 +209,7 @@
    "nome": "Discovery Channel",
    "categoria": "Documentários",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -218,7 +218,7 @@
    "nome": "Discovery Home e Health",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -227,7 +227,7 @@
    "nome": "Discovery ID",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -236,7 +236,7 @@
    "nome": "Discovery Kids",
    "categoria": "Infantil",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -245,7 +245,7 @@
    "nome": "Discovery Science",
    "categoria": "Documentários",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -254,7 +254,7 @@
    "nome": "Discovery Theater",
    "categoria": "Documentários",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -263,7 +263,7 @@
    "nome": "Discovery Turbo",
    "categoria": "Documentários",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -272,7 +272,7 @@
    "nome": "Discovery World",
    "categoria": "Documentários",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -281,7 +281,7 @@
    "nome": "DreamWorks",
    "categoria": "Infantil",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -290,7 +290,7 @@
    "nome": "DumDum",
    "categoria": "Infantil",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -299,7 +299,7 @@
    "nome": "E!",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -344,7 +344,7 @@
    "nome": "Fashion TV",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -353,7 +353,7 @@
    "nome": "Fish TV",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -362,7 +362,7 @@
    "nome": "Food Network",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -389,7 +389,7 @@
    "nome": "Globo",
    "categoria": "Canais Abertos",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -443,7 +443,7 @@
    "nome": "HBO",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -452,7 +452,7 @@
    "nome": "HBO 2",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -461,7 +461,7 @@
    "nome": "HBO Family",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -479,7 +479,7 @@
    "nome": "HBO Pop",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -488,7 +488,7 @@
    "nome": "HBO Signature",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -497,7 +497,7 @@
    "nome": "HBO Xtreme",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -506,7 +506,7 @@
    "nome": "HBO+",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -515,7 +515,7 @@
    "nome": "HGTV",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -524,7 +524,7 @@
    "nome": "History",
    "categoria": "Documentários",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -533,7 +533,7 @@
    "nome": "History 2",
    "categoria": "Documentários",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -542,7 +542,7 @@
    "nome": "JP News",
    "categoria": "Notícias",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -551,7 +551,7 @@
    "nome": "Lifetime",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -668,7 +668,7 @@
    "nome": "Premiere 5",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -677,7 +677,7 @@
    "nome": "Premiere 6",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -686,7 +686,7 @@
    "nome": "Premiere 7",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -695,7 +695,7 @@
    "nome": "Premiere 8",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -713,7 +713,7 @@
    "nome": "Record",
    "categoria": "Canais Abertos",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -731,7 +731,7 @@
    "nome": "RedeTV!",
    "categoria": "Canais Abertos",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -749,7 +749,7 @@
    "nome": "Sabor e Arte",
    "categoria": "Canais Abertos",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -776,7 +776,7 @@
    "nome": "Sony Channel",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -785,7 +785,7 @@
    "nome": "Sony Movies",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -794,7 +794,7 @@
    "nome": "Space",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -803,7 +803,7 @@
    "nome": "Sportv",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -812,7 +812,7 @@
    "nome": "Sportv 2",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -821,7 +821,7 @@
    "nome": "Sportv 3",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -830,7 +830,7 @@
    "nome": "SportyNet",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -839,7 +839,7 @@
    "nome": "SportyNet+ 1",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -848,7 +848,7 @@
    "nome": "SportyNet+ 2",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -857,7 +857,7 @@
    "nome": "SportyNet+ 3",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -875,7 +875,7 @@
    "nome": "Telecine Action",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -884,7 +884,7 @@
    "nome": "Telecine Cult",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -893,7 +893,7 @@
    "nome": "Telecine Fun",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -902,7 +902,7 @@
    "nome": "Telecine Pipoca",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -911,7 +911,7 @@
    "nome": "Telecine Premium",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -920,7 +920,7 @@
    "nome": "Telecine Touch",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -929,7 +929,7 @@
    "nome": "TLC",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -938,7 +938,7 @@
    "nome": "TNT",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -947,7 +947,7 @@
    "nome": "TNT Novelas",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -956,7 +956,7 @@
    "nome": "TNT Séries",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -965,7 +965,7 @@
    "nome": "Tooncast",
    "categoria": "Infantil",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -974,7 +974,7 @@
    "nome": "TV Aparecida",
    "categoria": "Canais Abertos",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -1001,7 +1001,7 @@
    "nome": "TV Gazeta",
    "categoria": "Canais Abertos",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -1019,7 +1019,7 @@
    "nome": "TV Ra Tim Bum",
    "categoria": "Infantil",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -1046,7 +1046,7 @@
    "nome": "Warner TV",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -1055,7 +1055,7 @@
    "nome": "WooHoo",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -1064,7 +1064,7 @@
    "nome": "XSports",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   }
