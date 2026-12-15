@@ -1,6 +1,6 @@
 {
- "quando": 1797233595,
- "duracao_seg": 657,
+ "quando": 1797328300,
+ "duracao_seg": 588,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -1046,7 +1046,7 @@
    "nome": "Warner TV",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -1055,7 +1055,7 @@
    "nome": "WooHoo",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
