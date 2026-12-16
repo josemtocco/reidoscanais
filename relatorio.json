@@ -1,6 +1,6 @@
 {
- "quando": 1797399943,
- "duracao_seg": 648,
+ "quando": 1797440113,
+ "duracao_seg": 654,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -1046,7 +1046,7 @@
    "nome": "Warner TV",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "servidor respondeu 403",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
