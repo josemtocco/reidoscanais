@@ -1,9 +1,9 @@
 {
- "quando": 1797465232,
- "duracao_seg": 657,
+ "quando": 1797484751,
+ "duracao_seg": 656,
  "resumo": {
-  "quebrado": 115,
-  "tocando": 3
+  "quebrado": 116,
+  "tocando": 2
  },
  "canais": [
   {
@@ -739,10 +739,10 @@
    "id": "rit",
    "nome": "RIT",
    "categoria": "Entretenimento",
-   "status": "tocando",
-   "motivo": "quadro de video decodificado",
-   "falhas": 0,
-   "url": "https://stream.ecast.com.br/rit-tv/index.m3u8"
+   "status": "quebrado",
+   "motivo": "servidor respondeu 404",
+   "falhas": 1,
+   "url": ""
   },
   {
    "id": "saborearte",
