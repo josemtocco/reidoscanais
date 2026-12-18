@@ -1,6 +1,6 @@
 {
- "quando": 1797596340,
- "duracao_seg": 655,
+ "quando": 1797630295,
+ "duracao_seg": 616,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -938,7 +938,7 @@
    "nome": "TNT",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -1046,7 +1046,7 @@
    "nome": "Warner TV",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -1055,7 +1055,7 @@
    "nome": "WooHoo",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -1064,7 +1064,7 @@
    "nome": "XSports",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   }
