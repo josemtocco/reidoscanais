@@ -1,9 +1,9 @@
 {
- "quando": 1797698882,
- "duracao_seg": 676,
+ "quando": 1797714144,
+ "duracao_seg": 648,
  "resumo": {
-  "quebrado": 116,
-  "tocando": 2
+  "quebrado": 115,
+  "tocando": 3
  },
  "canais": [
   {
@@ -181,10 +181,10 @@
    "id": "cnnbrasil",
    "nome": "CNN Brasil",
    "categoria": "Notícias",
-   "status": "quebrado",
-   "motivo": "servidor respondeu 404",
-   "falhas": 1,
-   "url": ""
+   "status": "tocando",
+   "motivo": "quadro de video decodificado",
+   "falhas": 0,
+   "url": "https://origin-fast.b-cdn.net/CNN_BRASIL/index.m3u8"
   },
   {
    "id": "combate",
@@ -1001,7 +1001,7 @@
    "nome": "TV Gazeta",
    "categoria": "Canais Abertos",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -1019,7 +1019,7 @@
    "nome": "TV Ra Tim Bum",
    "categoria": "Infantil",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -1046,7 +1046,7 @@
    "nome": "Warner TV",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
