@@ -1,6 +1,6 @@
 {
- "quando": 1797786240,
- "duracao_seg": 588,
+ "quando": 1797801565,
+ "duracao_seg": 634,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -317,7 +317,7 @@
    "nome": "ESPN 2",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
