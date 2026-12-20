@@ -1,6 +1,6 @@
 {
- "quando": 1797714144,
- "duracao_seg": 648,
+ "quando": 1797740750,
+ "duracao_seg": 647,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -434,7 +434,7 @@
    "nome": "GNT",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "canal so em DASH protegido (o SS IPTV nao abre)",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
