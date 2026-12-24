@@ -1,6 +1,6 @@
 {
- "quando": 1798090441,
- "duracao_seg": 579,
+ "quando": 1798119189,
+ "duracao_seg": 578,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -479,7 +479,7 @@
    "nome": "HBO Pop",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "servidor respondeu 403",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -488,7 +488,7 @@
    "nome": "HBO Signature",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "servidor respondeu 403",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
