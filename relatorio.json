@@ -1,9 +1,9 @@
 {
- "quando": 1798288961,
- "duracao_seg": 597,
+ "quando": 1798320904,
+ "duracao_seg": 646,
  "resumo": {
-  "quebrado": 115,
-  "tocando": 3
+  "quebrado": 116,
+  "tocando": 2
  },
  "canais": [
   {
@@ -982,10 +982,10 @@
    "id": "tvbrasil",
    "nome": "TV Brasil",
    "categoria": "Canais Abertos",
-   "status": "tocando",
-   "motivo": "quadro de video decodificado",
-   "falhas": 0,
-   "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8"
+   "status": "quebrado",
+   "motivo": "sem quadro de video",
+   "falhas": 1,
+   "url": ""
   },
   {
    "id": "tvcultura",
@@ -1055,7 +1055,7 @@
    "nome": "WooHoo",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "servidor respondeu 403",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
