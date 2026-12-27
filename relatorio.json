@@ -1,6 +1,6 @@
 {
- "quando": 1798376078,
- "duracao_seg": 576,
+ "quando": 1798408818,
+ "duracao_seg": 582,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -587,7 +587,7 @@
    "nome": "NSports",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
