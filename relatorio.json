@@ -1,6 +1,6 @@
 {
- "quando": 1798609333,
- "duracao_seg": 588,
+ "quando": 1798638920,
+ "duracao_seg": 592,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -47,7 +47,7 @@
    "nome": "Animal Planet",
    "categoria": "Documentários",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -56,7 +56,7 @@
    "nome": "Arte1",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "servidor respondeu 403",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -803,7 +803,7 @@
    "nome": "Sportv",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -812,7 +812,7 @@
    "nome": "Sportv 2",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
@@ -821,7 +821,7 @@
    "nome": "Sportv 3",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
