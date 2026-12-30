@@ -1,6 +1,6 @@
 {
- "quando": 1798586303,
- "duracao_seg": 597,
+ "quando": 1798609333,
+ "duracao_seg": 588,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -326,7 +326,7 @@
    "nome": "ESPN 3",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "o player nao entregou link de video",
    "falhas": 1,
    "url": ""
   },
