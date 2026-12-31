@@ -1,6 +1,6 @@
 {
- "quando": 1798726186,
- "duracao_seg": 865,
+ "quando": 1798759169,
+ "duracao_seg": 607,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -326,7 +326,7 @@
    "nome": "ESPN 3",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -335,7 +335,7 @@
    "nome": "ESPN 4",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -353,7 +353,7 @@
    "nome": "Fish TV",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -362,7 +362,7 @@
    "nome": "Food Network",
    "categoria": "Entretenimento",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -389,7 +389,7 @@
    "nome": "Globo",
    "categoria": "Canais Abertos",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -443,7 +443,7 @@
    "nome": "HBO",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -452,7 +452,7 @@
    "nome": "HBO 2",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -461,7 +461,7 @@
    "nome": "HBO Family",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -479,7 +479,7 @@
    "nome": "HBO Pop",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -488,7 +488,7 @@
    "nome": "HBO Signature",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -497,7 +497,7 @@
    "nome": "HBO Xtreme",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "sem quadro de video",
+   "motivo": "servidor respondeu 403",
    "falhas": 1,
    "url": ""
   },
@@ -596,7 +596,7 @@
    "nome": "Paramount+",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -605,7 +605,7 @@
    "nome": "Paramount+ 2",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -614,7 +614,7 @@
    "nome": "Paramount+ 3",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -623,7 +623,7 @@
    "nome": "Paramount+ 4",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -632,7 +632,7 @@
    "nome": "Premiere",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -641,7 +641,7 @@
    "nome": "Premiere 2",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -650,7 +650,7 @@
    "nome": "Premiere 3",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -659,7 +659,7 @@
    "nome": "Premiere 4",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -668,7 +668,7 @@
    "nome": "Premiere 5",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -677,7 +677,7 @@
    "nome": "Premiere 6",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -686,7 +686,7 @@
    "nome": "Premiere 7",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -695,7 +695,7 @@
    "nome": "Premiere 8",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -794,7 +794,7 @@
    "nome": "Space",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "servidor respondeu 403",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -830,7 +830,7 @@
    "nome": "SportyNet",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -839,7 +839,7 @@
    "nome": "SportyNet+ 1",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -848,7 +848,7 @@
    "nome": "SportyNet+ 2",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -857,7 +857,7 @@
    "nome": "SportyNet+ 3",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   },
@@ -938,7 +938,7 @@
    "nome": "TNT",
    "categoria": "Filmes e Séries",
    "status": "quebrado",
-   "motivo": "servidor respondeu 403",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   },
@@ -1064,7 +1064,7 @@
    "nome": "XSports",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "o player nao entregou link de video",
+   "motivo": "servidor respondeu 404",
    "falhas": 1,
    "url": ""
   }
