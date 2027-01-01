@@ -1,6 +1,6 @@
 {
- "quando": 1798783421,
- "duracao_seg": 629,
+ "quando": 1798832328,
+ "duracao_seg": 652,
  "resumo": {
   "quebrado": 115,
   "tocando": 3
@@ -1064,7 +1064,7 @@
    "nome": "XSports",
    "categoria": "Esportes",
    "status": "quebrado",
-   "motivo": "servidor respondeu 404",
+   "motivo": "sem quadro de video",
    "falhas": 1,
    "url": ""
   }
